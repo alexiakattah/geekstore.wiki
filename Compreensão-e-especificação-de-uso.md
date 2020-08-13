@@ -25,22 +25,22 @@ Publico cultura pop (filmes, desenhos, series, anime, jogos) - consumidor
 
 ***
 * Objetivos
-Desenvolver 
+Desenvolver uma loja virtual que atenda as necessidades da cultura pop
 ***
 
 * Tarefas
-
+desenvolver uma eccomerce e faer um marketing em cima dessa loja virtual
 ***
 * Dores
-
+A cultura pop as vees se vê um pouco limitada em relação a roupas, acessorios e sapatos. Esse eccomerce será criado para sanar essas dores
 ***
 * Necessidades
 
 ***
 * Características da plataforma
-
+Uma loja com todos os tipos de produtos pra cultura pop
 ***
 * Limitações da plataforma
-
+Pagamentos somente online
 ***
 * Soluções competidoras
